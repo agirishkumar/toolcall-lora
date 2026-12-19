@@ -1,0 +1,10 @@
+{
+  "model": "toolace",
+  "adapter": "toolace=runs/toolace_s0/adapter",
+  "result": {
+    "n": 541,
+    "strict_prompt": 0.5009,
+    "strict_instruction": 0.6139,
+    "truncated": 74
+  }
+}

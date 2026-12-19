@@ -1,0 +1,37 @@
+{
+  "model": "routed",
+  "adapter": null,
+  "result": {
+    "simple": {
+      "n": 400,
+      "accuracy": 0.85,
+      "reasons": {
+        "ok": 340,
+        "wrong value": 32,
+        "missing param": 13,
+        "no call": 12,
+        "unparseable tool call": 2,
+        "missing required param": 1
+      }
+    },
+    "multiple": {
+      "n": 200,
+      "accuracy": 0.87,
+      "reasons": {
+        "ok": 174,
+        "wrong value": 13,
+        "no call": 8,
+        "missing param": 4,
+        "more than one call": 1
+      }
+    },
+    "irrelevance": {
+      "n": 240,
+      "accuracy": 0.8917,
+      "reasons": {
+        "ok": 214,
+        "called a tool when none fit": 26
+      }
+    }
+  }
+}

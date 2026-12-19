@@ -1,0 +1,10 @@
+{
+  "model": "routed",
+  "adapter": null,
+  "result": {
+    "n": 541,
+    "strict_prompt": 0.5933,
+    "strict_instruction": 0.6882,
+    "truncated": 31
+  }
+}

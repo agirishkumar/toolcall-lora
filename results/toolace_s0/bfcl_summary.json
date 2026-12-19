@@ -1,0 +1,37 @@
+{
+  "model": "toolace",
+  "adapter": "toolace=runs/toolace_s0/adapter",
+  "result": {
+    "simple": {
+      "n": 400,
+      "accuracy": 0.8525,
+      "reasons": {
+        "ok": 341,
+        "wrong value": 33,
+        "missing param": 12,
+        "no call": 12,
+        "unparseable tool call": 1,
+        "missing required param": 1
+      }
+    },
+    "multiple": {
+      "n": 200,
+      "accuracy": 0.87,
+      "reasons": {
+        "ok": 174,
+        "wrong value": 13,
+        "no call": 8,
+        "missing param": 4,
+        "more than one call": 1
+      }
+    },
+    "irrelevance": {
+      "n": 240,
+      "accuracy": 0.8875,
+      "reasons": {
+        "ok": 213,
+        "called a tool when none fit": 27
+      }
+    }
+  }
+}

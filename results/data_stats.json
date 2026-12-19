@@ -1,0 +1,16 @@
+{
+  "source_rows": 11300,
+  "train": 9874,
+  "val": 400,
+  "train_kinds": {
+    "several calls": 3797,
+    "one call": 4785,
+    "no call": 1292
+  },
+  "dropped": {
+    "dropped: no parseable function list": 748,
+    "dropped: function name in BFCL": 119,
+    "dropped: unparseable call": 100,
+    "dropped: duplicate question": 59
+  }
+}

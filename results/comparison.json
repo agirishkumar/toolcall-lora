@@ -1,0 +1,71 @@
+{
+  "before": "results/base",
+  "after": "results/toolace_s0",
+  "tests": {
+    "BFCL simple": {
+      "n": 400,
+      "before": 83.0,
+      "after": 85.2,
+      "diff": 2.2,
+      "ci95": [
+        -0.8,
+        5.2
+      ],
+      "gained": 23,
+      "lost": 14,
+      "p": 0.1877
+    },
+    "BFCL multiple": {
+      "n": 200,
+      "before": 77.0,
+      "after": 87.0,
+      "diff": 10.0,
+      "ci95": [
+        4.5,
+        15.5
+      ],
+      "gained": 26,
+      "lost": 6,
+      "p": 0.0005
+    },
+    "BFCL irrelevance": {
+      "n": 240,
+      "before": 88.3,
+      "after": 88.8,
+      "diff": 0.4,
+      "ci95": [
+        -2.9,
+        3.8
+      ],
+      "gained": 9,
+      "lost": 8,
+      "p": 1.0
+    },
+    "BFCL all": {
+      "n": 840,
+      "before": 83.1,
+      "after": 86.7,
+      "diff": 3.6,
+      "ci95": [
+        1.4,
+        5.7
+      ],
+      "gained": 58,
+      "lost": 28,
+      "p": 0.0016
+    },
+    "IFEval strict prompt": {
+      "n": 541,
+      "before": 58.4,
+      "after": 50.1,
+      "diff": -8.3,
+      "ci95": [
+        -12.0,
+        -4.6
+      ],
+      "gained": 33,
+      "lost": 78,
+      "p": 0.0
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "model": "base",
+  "adapter": null,
+  "result": {
+    "simple": {
+      "n": 400,
+      "accuracy": 0.83,
+      "reasons": {
+        "ok": 332,
+        "wrong value": 37,
+        "missing param": 15,
+        "no call": 15,
+        "missing required param": 1
+      }
+    },
+    "multiple": {
+      "n": 200,
+      "accuracy": 0.77,
+      "reasons": {
+        "ok": 154,
+        "wrong value": 18,
+        "no call": 17,
+        "missing param": 6,
+        "wrong function": 3,
+        "more than one call": 1,
+        "missing required param": 1
+      }
+    },
+    "irrelevance": {
+      "n": 240,
+      "accuracy": 0.8833,
+      "reasons": {
+        "ok": 212,
+        "called a tool when none fit": 28
+      }
+    }
+  }
+}

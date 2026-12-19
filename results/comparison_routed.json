@@ -1,0 +1,71 @@
+{
+  "before": "results/base",
+  "after": "results/routed",
+  "tests": {
+    "BFCL simple": {
+      "n": 400,
+      "before": 83.0,
+      "after": 85.0,
+      "diff": 2.0,
+      "ci95": [
+        -1.0,
+        5.0
+      ],
+      "gained": 22,
+      "lost": 14,
+      "p": 0.243
+    },
+    "BFCL multiple": {
+      "n": 200,
+      "before": 77.0,
+      "after": 87.0,
+      "diff": 10.0,
+      "ci95": [
+        4.5,
+        15.5
+      ],
+      "gained": 26,
+      "lost": 6,
+      "p": 0.0005
+    },
+    "BFCL irrelevance": {
+      "n": 240,
+      "before": 88.3,
+      "after": 89.2,
+      "diff": 0.8,
+      "ci95": [
+        -2.5,
+        4.2
+      ],
+      "gained": 9,
+      "lost": 7,
+      "p": 0.8036
+    },
+    "BFCL all": {
+      "n": 840,
+      "before": 83.1,
+      "after": 86.7,
+      "diff": 3.6,
+      "ci95": [
+        1.4,
+        5.7
+      ],
+      "gained": 57,
+      "lost": 27,
+      "p": 0.0014
+    },
+    "IFEval strict prompt": {
+      "n": 541,
+      "before": 58.4,
+      "after": 59.3,
+      "diff": 0.9,
+      "ci95": [
+        -1.3,
+        3.1
+      ],
+      "gained": 21,
+      "lost": 16,
+      "p": 0.5114
+    }
+  }
+}
