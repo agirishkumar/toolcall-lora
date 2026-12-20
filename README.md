@@ -5,6 +5,8 @@ Fine-tuning a 0.6B-parameter language model to call tools, on one 6 GB laptop GP
 - **Model:** Qwen3-0.6B with a LoRA adapter (rank 16, 10.1 M trainable parameters), LoRA written from scratch
 - **Data:** 9,868 ToolACE conversations, one epoch, 53 minutes on an RTX 3060 Laptop (peak 4.7 GB)
 - **Result:** picking the right tool out of several rose from **77.0 % to 87.0 %**
+- **Trained adapter:** [Asuran9/qwen3-0.6b-toolcall-lora](https://huggingface.co/Asuran9/qwen3-0.6b-toolcall-lora) on
+  Hugging Face, ready to load with PEFT or vLLM
 - **Cost, and the fix:** plain instruction following fell by 8.3 points; routing only tool requests to the adapter
   removes the loss
 
