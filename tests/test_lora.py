@@ -48,3 +48,12 @@ def test_save_load_round_trip(tmp_path):
     lora.inject(fresh, r=2, alpha=4)
     lora.load_adapter(fresh, tmp_path)
     assert torch.allclose(fresh(x), m(x))
+
+
+def test_off_gives_the_base_model_and_switches_back():
+    m, x = trained()
+    with_adapter = m(x).detach()
+    with lora.off(m):
+        base = m(x).detach()
+    assert torch.equal(base, m.other(torch.tanh(m.q_proj.base(x)))) and not torch.allclose(base, with_adapter)
+    assert torch.equal(m(x), with_adapter)

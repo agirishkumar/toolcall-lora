@@ -1,0 +1,10 @@
+{
+  "model": "base",
+  "adapter": null,
+  "result": {
+    "n": 541,
+    "strict_prompt": 0.5675,
+    "strict_instruction": 0.6751,
+    "truncated": 40
+  }
+}

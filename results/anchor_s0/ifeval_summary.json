@@ -1,0 +1,10 @@
+{
+  "model": "anchor_s0",
+  "adapter": "anchor_s0=runs/anchor_s0/adapter",
+  "result": {
+    "n": 541,
+    "strict_prompt": 0.5675,
+    "strict_instruction": 0.6667,
+    "truncated": 33
+  }
+}

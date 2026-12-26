@@ -1,0 +1,71 @@
+{
+  "before": "results/base",
+  "after": "results/anchor_s0_merged",
+  "tests": {
+    "BFCL simple": {
+      "n": 400,
+      "before": 83.0,
+      "after": 84.8,
+      "diff": 1.8,
+      "ci95": [
+        -1.0,
+        4.8
+      ],
+      "gained": 20,
+      "lost": 13,
+      "p": 0.2962
+    },
+    "BFCL multiple": {
+      "n": 200,
+      "before": 77.0,
+      "after": 87.0,
+      "diff": 10.0,
+      "ci95": [
+        5.0,
+        15.5
+      ],
+      "gained": 25,
+      "lost": 5,
+      "p": 0.0003
+    },
+    "BFCL irrelevance": {
+      "n": 240,
+      "before": 88.3,
+      "after": 90.4,
+      "diff": 2.1,
+      "ci95": [
+        -0.8,
+        5.4
+      ],
+      "gained": 10,
+      "lost": 5,
+      "p": 0.3018
+    },
+    "BFCL all": {
+      "n": 840,
+      "before": 83.1,
+      "after": 86.9,
+      "diff": 3.8,
+      "ci95": [
+        1.8,
+        5.8
+      ],
+      "gained": 55,
+      "lost": 23,
+      "p": 0.0004
+    },
+    "IFEval strict prompt": {
+      "n": 541,
+      "before": 58.4,
+      "after": 56.7,
+      "diff": -1.7,
+      "ci95": [
+        -4.4,
+        1.1
+      ],
+      "gained": 24,
+      "lost": 33,
+      "p": 0.2892
+    }
+  }
+}

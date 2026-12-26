@@ -3,6 +3,7 @@
 A wrapped layer computes  W x + (alpha / r) * B(A(dropout(x)))  with W frozen, A random and B zero, so
 training starts exactly at the base model.
 """
+import contextlib
 import json
 import math
 from pathlib import Path
@@ -24,8 +25,11 @@ class LoRALinear(nn.Module):
         self.B = nn.Parameter(torch.zeros(base.out_features, r, **kw))
         nn.init.kaiming_uniform_(self.A, a=math.sqrt(5))
         self.drop = nn.Dropout(dropout)
+        self.on = True
 
     def forward(self, x):
+        if not self.on:
+            return self.base(x)
         # compute in the model's dtype: an fp32 copy of every input would not fit 6 GB without checkpointing
         h = linear(self.drop(x), self.A.to(x.dtype))
         return self.base(x) + self.scale * linear(h, self.B.to(x.dtype))
@@ -46,6 +50,19 @@ def inject(model, r=16, alpha=32, dropout=0.0, targets=TARGETS):
 
 def _wrapped(model):
     return {n: m for n, m in model.named_modules() if isinstance(m, LoRALinear)}
+
+
+@contextlib.contextmanager
+def off(model):
+    """Inside the block the model is the frozen base again: the teacher for a distillation loss."""
+    wrapped = list(_wrapped(model).values())
+    for m in wrapped:
+        m.on = False
+    try:
+        yield model
+    finally:
+        for m in wrapped:
+            m.on = True
 
 
 def save_adapter(model, path, base_name, r, alpha):

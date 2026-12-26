@@ -1,0 +1,1657 @@
+{
+  "layers_by_quarter": [
+    [
+      0,
+      6
+    ],
+    [
+      7,
+      13
+    ],
+    [
+      14,
+      20
+    ],
+    [
+      21,
+      27
+    ]
+  ],
+  "base": "results/base",
+  "variants": {
+    "d0000": {
+      "matrices_on": 0,
+      "BFCL simple": {
+        "n": 400,
+        "before": 83.0,
+        "after": 83.5,
+        "diff": 0.5,
+        "ci95": [
+          0.0,
+          1.2
+        ],
+        "gained": 2,
+        "lost": 0,
+        "p": 0.5
+      },
+      "BFCL multiple": {
+        "n": 200,
+        "before": 77.0,
+        "after": 76.0,
+        "diff": -1.0,
+        "ci95": [
+          -2.5,
+          0.0
+        ],
+        "gained": 0,
+        "lost": 2,
+        "p": 0.5
+      },
+      "BFCL irrelevance": {
+        "n": 240,
+        "before": 88.3,
+        "after": 88.8,
+        "diff": 0.4,
+        "ci95": [
+          0.0,
+          1.2
+        ],
+        "gained": 1,
+        "lost": 0,
+        "p": 1.0
+      },
+      "BFCL all": {
+        "n": 840,
+        "before": 83.1,
+        "after": 83.2,
+        "diff": 0.1,
+        "ci95": [
+          -0.4,
+          0.6
+        ],
+        "gained": 3,
+        "lost": 2,
+        "p": 1.0
+      },
+      "IFEval strict prompt": {
+        "n": 541,
+        "before": 58.4,
+        "after": 58.0,
+        "diff": -0.4,
+        "ci95": [
+          -2.6,
+          2.0
+        ],
+        "gained": 19,
+        "lost": 21,
+        "p": 0.8746
+      },
+      "ifeval_mean_tokens": 246.7,
+      "ifeval_truncated": 25,
+      "dev": {
+        "val_loss": 0.2365,
+        "plain_kl": 0.0
+      }
+    },
+    "d0001": {
+      "matrices_on": 49,
+      "BFCL simple": {
+        "n": 400,
+        "before": 83.0,
+        "after": 81.2,
+        "diff": -1.8,
+        "ci95": [
+          -3.5,
+          0.0
+        ],
+        "gained": 3,
+        "lost": 10,
+        "p": 0.0923
+      },
+      "BFCL multiple": {
+        "n": 200,
+        "before": 77.0,
+        "after": 78.0,
+        "diff": 1.0,
+        "ci95": [
+          -1.5,
+          3.5
+        ],
+        "gained": 4,
+        "lost": 2,
+        "p": 0.6875
+      },
+      "BFCL irrelevance": {
+        "n": 240,
+        "before": 88.3,
+        "after": 88.3,
+        "diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "gained": 0,
+        "lost": 0,
+        "p": 1.0
+      },
+      "BFCL all": {
+        "n": 840,
+        "before": 83.1,
+        "after": 82.5,
+        "diff": -0.6,
+        "ci95": [
+          -1.5,
+          0.4
+        ],
+        "gained": 7,
+        "lost": 12,
+        "p": 0.3593
+      },
+      "IFEval strict prompt": {
+        "n": 541,
+        "before": 58.4,
+        "after": 58.0,
+        "diff": -0.4,
+        "ci95": [
+          -3.1,
+          2.6
+        ],
+        "gained": 32,
+        "lost": 34,
+        "p": 0.9022
+      },
+      "ifeval_mean_tokens": 225.1,
+      "ifeval_truncated": 20,
+      "dev": {
+        "val_loss": 0.1887,
+        "plain_kl": 0.0114
+      }
+    },
+    "d0010": {
+      "matrices_on": 49,
+      "BFCL simple": {
+        "n": 400,
+        "before": 83.0,
+        "after": 84.2,
+        "diff": 1.2,
+        "ci95": [
+          -1.0,
+          3.8
+        ],
+        "gained": 14,
+        "lost": 9,
+        "p": 0.4049
+      },
+      "BFCL multiple": {
+        "n": 200,
+        "before": 77.0,
+        "after": 80.0,
+        "diff": 3.0,
+        "ci95": [
+          -1.0,
+          7.0
+        ],
+        "gained": 11,
+        "lost": 5,
+        "p": 0.2101
+      },
+      "BFCL irrelevance": {
+        "n": 240,
+        "before": 88.3,
+        "after": 90.4,
+        "diff": 2.1,
+        "ci95": [
+          0.0,
+          4.2
+        ],
+        "gained": 6,
+        "lost": 1,
+        "p": 0.125
+      },
+      "BFCL all": {
+        "n": 840,
+        "before": 83.1,
+        "after": 85.0,
+        "diff": 1.9,
+        "ci95": [
+          0.4,
+          3.5
+        ],
+        "gained": 31,
+        "lost": 15,
+        "p": 0.0259
+      },
+      "IFEval strict prompt": {
+        "n": 541,
+        "before": 58.4,
+        "after": 55.1,
+        "diff": -3.3,
+        "ci95": [
+          -6.7,
+          0.0
+        ],
+        "gained": 33,
+        "lost": 51,
+        "p": 0.063
+      },
+      "ifeval_mean_tokens": 365.7,
+      "ifeval_truncated": 53,
+      "dev": {
+        "val_loss": 0.1515,
+        "plain_kl": 0.0296
+      }
+    },
+    "d0011": {
+      "matrices_on": 98,
+      "BFCL simple": {
+        "n": 400,
+        "before": 83.0,
+        "after": 83.5,
+        "diff": 0.5,
+        "ci95": [
+          -1.8,
+          2.8
+        ],
+        "gained": 11,
+        "lost": 9,
+        "p": 0.8238
+      },
+      "BFCL multiple": {
+        "n": 200,
+        "before": 77.0,
+        "after": 82.5,
+        "diff": 5.5,
+        "ci95": [
+          1.5,
+          10.0
+        ],
+        "gained": 15,
+        "lost": 4,
+        "p": 0.0192
+      },
+      "BFCL irrelevance": {
+        "n": 240,
+        "before": 88.3,
+        "after": 90.4,
+        "diff": 2.1,
+        "ci95": [
+          0.4,
+          4.2
+        ],
+        "gained": 5,
+        "lost": 0,
+        "p": 0.0625
+      },
+      "BFCL all": {
+        "n": 840,
+        "before": 83.1,
+        "after": 85.2,
+        "diff": 2.1,
+        "ci95": [
+          0.7,
+          3.7
+        ],
+        "gained": 31,
+        "lost": 13,
+        "p": 0.0096
+      },
+      "IFEval strict prompt": {
+        "n": 541,
+        "before": 58.4,
+        "after": 52.3,
+        "diff": -6.1,
+        "ci95": [
+          -9.2,
+          -3.0
+        ],
+        "gained": 22,
+        "lost": 55,
+        "p": 0.0002
+      },
+      "ifeval_mean_tokens": 311.7,
+      "ifeval_truncated": 40,
+      "dev": {
+        "val_loss": 0.1324,
+        "plain_kl": 0.0527
+      }
+    },
+    "d0100": {
+      "matrices_on": 49,
+      "BFCL simple": {
+        "n": 400,
+        "before": 83.0,
+        "after": 83.2,
+        "diff": 0.2,
+        "ci95": [
+          -2.2,
+          2.8
+        ],
+        "gained": 13,
+        "lost": 12,
+        "p": 1.0
+      },
+      "BFCL multiple": {
+        "n": 200,
+        "before": 77.0,
+        "after": 88.0,
+        "diff": 11.0,
+        "ci95": [
+          6.0,
+          16.0
+        ],
+        "gained": 25,
+        "lost": 3,
+        "p": 0.0
+      },
+      "BFCL irrelevance": {
+        "n": 240,
+        "before": 88.3,
+        "after": 86.7,
+        "diff": -1.7,
+        "ci95": [
+          -4.2,
+          0.4
+        ],
+        "gained": 2,
+        "lost": 6,
+        "p": 0.2891
+      },
+      "BFCL all": {
+        "n": 840,
+        "before": 83.1,
+        "after": 85.4,
+        "diff": 2.3,
+        "ci95": [
+          0.5,
+          4.0
+        ],
+        "gained": 40,
+        "lost": 21,
+        "p": 0.0204
+      },
+      "IFEval strict prompt": {
+        "n": 541,
+        "before": 58.4,
+        "after": 54.2,
+        "diff": -4.3,
+        "ci95": [
+          -7.6,
+          -0.9
+        ],
+        "gained": 31,
+        "lost": 54,
+        "p": 0.0165
+      },
+      "ifeval_mean_tokens": 323.6,
+      "ifeval_truncated": 42,
+      "dev": {
+        "val_loss": 0.1701,
+        "plain_kl": 0.022
+      }
+    },
+    "d0101": {
+      "matrices_on": 98,
+      "BFCL simple": {
+        "n": 400,
+        "before": 83.0,
+        "after": 82.0,
+        "diff": -1.0,
+        "ci95": [
+          -3.8,
+          1.8
+        ],
+        "gained": 13,
+        "lost": 17,
+        "p": 0.5847
+      },
+      "BFCL multiple": {
+        "n": 200,
+        "before": 77.0,
+        "after": 87.5,
+        "diff": 10.5,
+        "ci95": [
+          5.5,
+          15.5
+        ],
+        "gained": 25,
+        "lost": 4,
+        "p": 0.0001
+      },
+      "BFCL irrelevance": {
+        "n": 240,
+        "before": 88.3,
+        "after": 86.7,
+        "diff": -1.7,
+        "ci95": [
+          -4.2,
+          0.4
+        ],
+        "gained": 2,
+        "lost": 6,
+        "p": 0.2891
+      },
+      "BFCL all": {
+        "n": 840,
+        "before": 83.1,
+        "after": 84.6,
+        "diff": 1.5,
+        "ci95": [
+          -0.4,
+          3.5
+        ],
+        "gained": 40,
+        "lost": 27,
+        "p": 0.1421
+      },
+      "IFEval strict prompt": {
+        "n": 541,
+        "before": 58.4,
+        "after": 54.3,
+        "diff": -4.1,
+        "ci95": [
+          -7.4,
+          -0.9
+        ],
+        "gained": 30,
+        "lost": 52,
+        "p": 0.0198
+      },
+      "ifeval_mean_tokens": 320.8,
+      "ifeval_truncated": 46,
+      "dev": {
+        "val_loss": 0.1378,
+        "plain_kl": 0.0345
+      }
+    },
+    "d0110": {
+      "matrices_on": 98,
+      "BFCL simple": {
+        "n": 400,
+        "before": 83.0,
+        "after": 84.0,
+        "diff": 1.0,
+        "ci95": [
+          -1.8,
+          3.8
+        ],
+        "gained": 17,
+        "lost": 13,
+        "p": 0.5847
+      },
+      "BFCL multiple": {
+        "n": 200,
+        "before": 77.0,
+        "after": 86.0,
+        "diff": 9.0,
+        "ci95": [
+          4.0,
+          14.0
+        ],
+        "gained": 22,
+        "lost": 4,
+        "p": 0.0005
+      },
+      "BFCL irrelevance": {
+        "n": 240,
+        "before": 88.3,
+        "after": 91.2,
+        "diff": 2.9,
+        "ci95": [
+          0.0,
+          5.8
+        ],
+        "gained": 10,
+        "lost": 3,
+        "p": 0.0923
+      },
+      "BFCL all": {
+        "n": 840,
+        "before": 83.1,
+        "after": 86.5,
+        "diff": 3.5,
+        "ci95": [
+          1.5,
+          5.4
+        ],
+        "gained": 49,
+        "lost": 20,
+        "p": 0.0006
+      },
+      "IFEval strict prompt": {
+        "n": 541,
+        "before": 58.4,
+        "after": 51.4,
+        "diff": -7.0,
+        "ci95": [
+          -10.5,
+          -3.5
+        ],
+        "gained": 30,
+        "lost": 68,
+        "p": 0.0002
+      },
+      "ifeval_mean_tokens": 486.7,
+      "ifeval_truncated": 87,
+      "dev": {
+        "val_loss": 0.1264,
+        "plain_kl": 0.0641
+      }
+    },
+    "d0111": {
+      "matrices_on": 147,
+      "BFCL simple": {
+        "n": 400,
+        "before": 83.0,
+        "after": 82.5,
+        "diff": -0.5,
+        "ci95": [
+          -3.0,
+          2.2
+        ],
+        "gained": 13,
+        "lost": 15,
+        "p": 0.8506
+      },
+      "BFCL multiple": {
+        "n": 200,
+        "before": 77.0,
+        "after": 85.0,
+        "diff": 8.0,
+        "ci95": [
+          3.5,
+          13.0
+        ],
+        "gained": 20,
+        "lost": 4,
+        "p": 0.0015
+      },
+      "BFCL irrelevance": {
+        "n": 240,
+        "before": 88.3,
+        "after": 91.7,
+        "diff": 3.3,
+        "ci95": [
+          0.4,
+          6.7
+        ],
+        "gained": 11,
+        "lost": 3,
+        "p": 0.0574
+      },
+      "BFCL all": {
+        "n": 840,
+        "before": 83.1,
+        "after": 85.7,
+        "diff": 2.6,
+        "ci95": [
+          0.7,
+          4.5
+        ],
+        "gained": 44,
+        "lost": 22,
+        "p": 0.0092
+      },
+      "IFEval strict prompt": {
+        "n": 541,
+        "before": 58.4,
+        "after": 52.9,
+        "diff": -5.5,
+        "ci95": [
+          -9.2,
+          -1.8
+        ],
+        "gained": 37,
+        "lost": 67,
+        "p": 0.0042
+      },
+      "ifeval_mean_tokens": 412.4,
+      "ifeval_truncated": 70,
+      "dev": {
+        "val_loss": 0.1135,
+        "plain_kl": 0.0876
+      }
+    },
+    "d1000": {
+      "matrices_on": 49,
+      "BFCL simple": {
+        "n": 400,
+        "before": 83.0,
+        "after": 88.0,
+        "diff": 5.0,
+        "ci95": [
+          2.5,
+          7.8
+        ],
+        "gained": 25,
+        "lost": 5,
+        "p": 0.0003
+      },
+      "BFCL multiple": {
+        "n": 200,
+        "before": 77.0,
+        "after": 88.0,
+        "diff": 11.0,
+        "ci95": [
+          6.0,
+          16.0
+        ],
+        "gained": 25,
+        "lost": 3,
+        "p": 0.0
+      },
+      "BFCL irrelevance": {
+        "n": 240,
+        "before": 88.3,
+        "after": 79.6,
+        "diff": -8.8,
+        "ci95": [
+          -12.5,
+          -5.4
+        ],
+        "gained": 0,
+        "lost": 21,
+        "p": 0.0
+      },
+      "BFCL all": {
+        "n": 840,
+        "before": 83.1,
+        "after": 85.6,
+        "diff": 2.5,
+        "ci95": [
+          0.5,
+          4.6
+        ],
+        "gained": 50,
+        "lost": 29,
+        "p": 0.0238
+      },
+      "IFEval strict prompt": {
+        "n": 541,
+        "before": 58.4,
+        "after": 55.5,
+        "diff": -3.0,
+        "ci95": [
+          -6.1,
+          0.2
+        ],
+        "gained": 31,
+        "lost": 47,
+        "p": 0.0888
+      },
+      "ifeval_mean_tokens": 283.8,
+      "ifeval_truncated": 34,
+      "dev": {
+        "val_loss": 0.1883,
+        "plain_kl": 0.015
+      }
+    },
+    "d1001": {
+      "matrices_on": 98,
+      "BFCL simple": {
+        "n": 400,
+        "before": 83.0,
+        "after": 86.0,
+        "diff": 3.0,
+        "ci95": [
+          0.2,
+          5.8
+        ],
+        "gained": 22,
+        "lost": 10,
+        "p": 0.0501
+      },
+      "BFCL multiple": {
+        "n": 200,
+        "before": 77.0,
+        "after": 88.0,
+        "diff": 11.0,
+        "ci95": [
+          6.0,
+          16.0
+        ],
+        "gained": 25,
+        "lost": 3,
+        "p": 0.0
+      },
+      "BFCL irrelevance": {
+        "n": 240,
+        "before": 88.3,
+        "after": 79.6,
+        "diff": -8.8,
+        "ci95": [
+          -12.5,
+          -5.4
+        ],
+        "gained": 0,
+        "lost": 21,
+        "p": 0.0
+      },
+      "BFCL all": {
+        "n": 840,
+        "before": 83.1,
+        "after": 84.6,
+        "diff": 1.5,
+        "ci95": [
+          -0.6,
+          3.7
+        ],
+        "gained": 47,
+        "lost": 34,
+        "p": 0.1821
+      },
+      "IFEval strict prompt": {
+        "n": 541,
+        "before": 58.4,
+        "after": 56.0,
+        "diff": -2.4,
+        "ci95": [
+          -5.7,
+          0.9
+        ],
+        "gained": 36,
+        "lost": 49,
+        "p": 0.1928
+      },
+      "ifeval_mean_tokens": 248.5,
+      "ifeval_truncated": 26,
+      "dev": {
+        "val_loss": 0.1519,
+        "plain_kl": 0.0275
+      }
+    },
+    "d1010": {
+      "matrices_on": 98,
+      "BFCL simple": {
+        "n": 400,
+        "before": 83.0,
+        "after": 87.8,
+        "diff": 4.8,
+        "ci95": [
+          2.0,
+          7.5
+        ],
+        "gained": 26,
+        "lost": 7,
+        "p": 0.0013
+      },
+      "BFCL multiple": {
+        "n": 200,
+        "before": 77.0,
+        "after": 87.5,
+        "diff": 10.5,
+        "ci95": [
+          5.5,
+          16.0
+        ],
+        "gained": 26,
+        "lost": 5,
+        "p": 0.0002
+      },
+      "BFCL irrelevance": {
+        "n": 240,
+        "before": 88.3,
+        "after": 83.8,
+        "diff": -4.6,
+        "ci95": [
+          -7.5,
+          -1.7
+        ],
+        "gained": 1,
+        "lost": 12,
+        "p": 0.0034
+      },
+      "BFCL all": {
+        "n": 840,
+        "before": 83.1,
+        "after": 86.5,
+        "diff": 3.5,
+        "ci95": [
+          1.4,
+          5.5
+        ],
+        "gained": 53,
+        "lost": 24,
+        "p": 0.0013
+      },
+      "IFEval strict prompt": {
+        "n": 541,
+        "before": 58.4,
+        "after": 53.2,
+        "diff": -5.2,
+        "ci95": [
+          -8.3,
+          -1.8
+        ],
+        "gained": 27,
+        "lost": 55,
+        "p": 0.0026
+      },
+      "ifeval_mean_tokens": 382.5,
+      "ifeval_truncated": 57,
+      "dev": {
+        "val_loss": 0.1284,
+        "plain_kl": 0.0488
+      }
+    },
+    "d1011": {
+      "matrices_on": 147,
+      "BFCL simple": {
+        "n": 400,
+        "before": 83.0,
+        "after": 86.8,
+        "diff": 3.8,
+        "ci95": [
+          0.8,
+          6.8
+        ],
+        "gained": 26,
+        "lost": 11,
+        "p": 0.0201
+      },
+      "BFCL multiple": {
+        "n": 200,
+        "before": 77.0,
+        "after": 87.5,
+        "diff": 10.5,
+        "ci95": [
+          5.0,
+          16.0
+        ],
+        "gained": 27,
+        "lost": 6,
+        "p": 0.0003
+      },
+      "BFCL irrelevance": {
+        "n": 240,
+        "before": 88.3,
+        "after": 84.6,
+        "diff": -3.8,
+        "ci95": [
+          -6.7,
+          -0.8
+        ],
+        "gained": 2,
+        "lost": 11,
+        "p": 0.0225
+      },
+      "BFCL all": {
+        "n": 840,
+        "before": 83.1,
+        "after": 86.3,
+        "diff": 3.2,
+        "ci95": [
+          1.1,
+          5.4
+        ],
+        "gained": 55,
+        "lost": 28,
+        "p": 0.004
+      },
+      "IFEval strict prompt": {
+        "n": 541,
+        "before": 58.4,
+        "after": 53.8,
+        "diff": -4.6,
+        "ci95": [
+          -7.9,
+          -1.3
+        ],
+        "gained": 30,
+        "lost": 55,
+        "p": 0.0088
+      },
+      "ifeval_mean_tokens": 349.3,
+      "ifeval_truncated": 50,
+      "dev": {
+        "val_loss": 0.1166,
+        "plain_kl": 0.0732
+      }
+    },
+    "d1100": {
+      "matrices_on": 98,
+      "BFCL simple": {
+        "n": 400,
+        "before": 83.0,
+        "after": 86.0,
+        "diff": 3.0,
+        "ci95": [
+          0.0,
+          6.0
+        ],
+        "gained": 26,
+        "lost": 14,
+        "p": 0.0807
+      },
+      "BFCL multiple": {
+        "n": 200,
+        "before": 77.0,
+        "after": 88.5,
+        "diff": 11.5,
+        "ci95": [
+          6.0,
+          17.5
+        ],
+        "gained": 29,
+        "lost": 6,
+        "p": 0.0001
+      },
+      "BFCL irrelevance": {
+        "n": 240,
+        "before": 88.3,
+        "after": 83.8,
+        "diff": -4.6,
+        "ci95": [
+          -7.9,
+          -1.2
+        ],
+        "gained": 3,
+        "lost": 14,
+        "p": 0.0127
+      },
+      "BFCL all": {
+        "n": 840,
+        "before": 83.1,
+        "after": 86.0,
+        "diff": 2.9,
+        "ci95": [
+          0.6,
+          5.0
+        ],
+        "gained": 58,
+        "lost": 34,
+        "p": 0.016
+      },
+      "IFEval strict prompt": {
+        "n": 541,
+        "before": 58.4,
+        "after": 56.2,
+        "diff": -2.2,
+        "ci95": [
+          -5.5,
+          1.1
+        ],
+        "gained": 39,
+        "lost": 51,
+        "p": 0.2461
+      },
+      "ifeval_mean_tokens": 338.4,
+      "ifeval_truncated": 47,
+      "dev": {
+        "val_loss": 0.149,
+        "plain_kl": 0.0458
+      }
+    },
+    "d1101": {
+      "matrices_on": 147,
+      "BFCL simple": {
+        "n": 400,
+        "before": 83.0,
+        "after": 86.0,
+        "diff": 3.0,
+        "ci95": [
+          0.2,
+          5.8
+        ],
+        "gained": 23,
+        "lost": 11,
+        "p": 0.0576
+      },
+      "BFCL multiple": {
+        "n": 200,
+        "before": 77.0,
+        "after": 88.0,
+        "diff": 11.0,
+        "ci95": [
+          5.5,
+          16.5
+        ],
+        "gained": 28,
+        "lost": 6,
+        "p": 0.0002
+      },
+      "BFCL irrelevance": {
+        "n": 240,
+        "before": 88.3,
+        "after": 82.5,
+        "diff": -5.8,
+        "ci95": [
+          -9.2,
+          -2.5
+        ],
+        "gained": 2,
+        "lost": 16,
+        "p": 0.0013
+      },
+      "BFCL all": {
+        "n": 840,
+        "before": 83.1,
+        "after": 85.5,
+        "diff": 2.4,
+        "ci95": [
+          0.2,
+          4.5
+        ],
+        "gained": 53,
+        "lost": 33,
+        "p": 0.0399
+      },
+      "IFEval strict prompt": {
+        "n": 541,
+        "before": 58.4,
+        "after": 55.8,
+        "diff": -2.6,
+        "ci95": [
+          -6.1,
+          0.9
+        ],
+        "gained": 43,
+        "lost": 57,
+        "p": 0.1933
+      },
+      "ifeval_mean_tokens": 304.2,
+      "ifeval_truncated": 37,
+      "dev": {
+        "val_loss": 0.1228,
+        "plain_kl": 0.0592
+      }
+    },
+    "d1110": {
+      "matrices_on": 147,
+      "BFCL simple": {
+        "n": 400,
+        "before": 83.0,
+        "after": 85.8,
+        "diff": 2.8,
+        "ci95": [
+          -0.2,
+          5.8
+        ],
+        "gained": 23,
+        "lost": 12,
+        "p": 0.0895
+      },
+      "BFCL multiple": {
+        "n": 200,
+        "before": 77.0,
+        "after": 88.0,
+        "diff": 11.0,
+        "ci95": [
+          6.0,
+          16.5
+        ],
+        "gained": 26,
+        "lost": 4,
+        "p": 0.0001
+      },
+      "BFCL irrelevance": {
+        "n": 240,
+        "before": 88.3,
+        "after": 88.8,
+        "diff": 0.4,
+        "ci95": [
+          -2.5,
+          3.8
+        ],
+        "gained": 8,
+        "lost": 7,
+        "p": 1.0
+      },
+      "BFCL all": {
+        "n": 840,
+        "before": 83.1,
+        "after": 87.1,
+        "diff": 4.0,
+        "ci95": [
+          1.9,
+          6.1
+        ],
+        "gained": 57,
+        "lost": 23,
+        "p": 0.0002
+      },
+      "IFEval strict prompt": {
+        "n": 541,
+        "before": 58.4,
+        "after": 49.4,
+        "diff": -9.1,
+        "ci95": [
+          -12.8,
+          -5.4
+        ],
+        "gained": 31,
+        "lost": 80,
+        "p": 0.0
+      },
+      "ifeval_mean_tokens": 508.3,
+      "ifeval_truncated": 93,
+      "dev": {
+        "val_loss": 0.1156,
+        "plain_kl": 0.0908
+      }
+    },
+    "d1111": {
+      "matrices_on": 196,
+      "BFCL simple": {
+        "n": 400,
+        "before": 83.0,
+        "after": 84.8,
+        "diff": 1.8,
+        "ci95": [
+          -1.2,
+          5.0
+        ],
+        "gained": 24,
+        "lost": 17,
+        "p": 0.3489
+      },
+      "BFCL multiple": {
+        "n": 200,
+        "before": 77.0,
+        "after": 87.0,
+        "diff": 10.0,
+        "ci95": [
+          4.5,
+          15.5
+        ],
+        "gained": 26,
+        "lost": 6,
+        "p": 0.0005
+      },
+      "BFCL irrelevance": {
+        "n": 240,
+        "before": 88.3,
+        "after": 89.2,
+        "diff": 0.8,
+        "ci95": [
+          -2.5,
+          4.2
+        ],
+        "gained": 9,
+        "lost": 7,
+        "p": 0.8036
+      },
+      "BFCL all": {
+        "n": 840,
+        "before": 83.1,
+        "after": 86.5,
+        "diff": 3.5,
+        "ci95": [
+          1.3,
+          5.6
+        ],
+        "gained": 59,
+        "lost": 30,
+        "p": 0.0028
+      },
+      "IFEval strict prompt": {
+        "n": 541,
+        "before": 58.4,
+        "after": 48.2,
+        "diff": -10.2,
+        "ci95": [
+          -13.9,
+          -6.5
+        ],
+        "gained": 30,
+        "lost": 85,
+        "p": 0.0
+      },
+      "ifeval_mean_tokens": 439.9,
+      "ifeval_truncated": 76,
+      "dev": {
+        "val_loss": 0.1077,
+        "plain_kl": 0.115
+      }
+    },
+    "attn": {
+      "matrices_on": 112,
+      "BFCL simple": {
+        "n": 400,
+        "before": 83.0,
+        "after": 86.8,
+        "diff": 3.8,
+        "ci95": [
+          1.2,
+          6.2
+        ],
+        "gained": 21,
+        "lost": 6,
+        "p": 0.0059
+      },
+      "BFCL multiple": {
+        "n": 200,
+        "before": 77.0,
+        "after": 88.5,
+        "diff": 11.5,
+        "ci95": [
+          6.5,
+          17.0
+        ],
+        "gained": 27,
+        "lost": 4,
+        "p": 0.0
+      },
+      "BFCL irrelevance": {
+        "n": 240,
+        "before": 88.3,
+        "after": 84.6,
+        "diff": -3.8,
+        "ci95": [
+          -6.7,
+          -0.8
+        ],
+        "gained": 2,
+        "lost": 11,
+        "p": 0.0225
+      },
+      "BFCL all": {
+        "n": 840,
+        "before": 83.1,
+        "after": 86.5,
+        "diff": 3.5,
+        "ci95": [
+          1.5,
+          5.4
+        ],
+        "gained": 50,
+        "lost": 21,
+        "p": 0.0008
+      },
+      "IFEval strict prompt": {
+        "n": 541,
+        "before": 58.4,
+        "after": 52.7,
+        "diff": -5.7,
+        "ci95": [
+          -9.2,
+          -2.2
+        ],
+        "gained": 33,
+        "lost": 64,
+        "p": 0.0022
+      },
+      "ifeval_mean_tokens": 329.8,
+      "ifeval_truncated": 44,
+      "dev": {
+        "val_loss": 0.1452,
+        "plain_kl": 0.0391
+      }
+    },
+    "mlp": {
+      "matrices_on": 84,
+      "BFCL simple": {
+        "n": 400,
+        "before": 83.0,
+        "after": 86.0,
+        "diff": 3.0,
+        "ci95": [
+          0.5,
+          5.5
+        ],
+        "gained": 19,
+        "lost": 7,
+        "p": 0.029
+      },
+      "BFCL multiple": {
+        "n": 200,
+        "before": 77.0,
+        "after": 89.0,
+        "diff": 12.0,
+        "ci95": [
+          7.0,
+          17.0
+        ],
+        "gained": 26,
+        "lost": 2,
+        "p": 0.0
+      },
+      "BFCL irrelevance": {
+        "n": 240,
+        "before": 88.3,
+        "after": 85.0,
+        "diff": -3.3,
+        "ci95": [
+          -6.2,
+          -0.4
+        ],
+        "gained": 3,
+        "lost": 11,
+        "p": 0.0574
+      },
+      "BFCL all": {
+        "n": 840,
+        "before": 83.1,
+        "after": 86.4,
+        "diff": 3.3,
+        "ci95": [
+          1.4,
+          5.2
+        ],
+        "gained": 48,
+        "lost": 20,
+        "p": 0.0009
+      },
+      "IFEval strict prompt": {
+        "n": 541,
+        "before": 58.4,
+        "after": 55.5,
+        "diff": -3.0,
+        "ci95": [
+          -6.1,
+          0.4
+        ],
+        "gained": 33,
+        "lost": 49,
+        "p": 0.097
+      },
+      "ifeval_mean_tokens": 334.1,
+      "ifeval_truncated": 44,
+      "dev": {
+        "val_loss": 0.1196,
+        "plain_kl": 0.0378
+      }
+    }
+  },
+  "shapley_by_quarter": {
+    "BFCL simple": {
+      "share": [
+        3.35,
+        -0.94,
+        0.19,
+        -1.35
+      ],
+      "ci95": [
+        [
+          1.69,
+          5.1
+        ],
+        [
+          -2.25,
+          0.33
+        ],
+        [
+          -0.92,
+          1.27
+        ],
+        [
+          -2.25,
+          -0.54
+        ]
+      ]
+    },
+    "BFCL multiple": {
+      "share": [
+        5.62,
+        4.46,
+        0.62,
+        0.29
+      ],
+      "ci95": [
+        [
+          2.96,
+          8.33
+        ],
+        [
+          1.79,
+          7.29
+        ],
+        [
+          -1.25,
+          2.5
+        ],
+        [
+          -0.96,
+          1.54
+        ]
+      ]
+    },
+    "BFCL irrelevance": {
+      "share": [
+        -5.49,
+        1.67,
+        4.24,
+        0.0
+      ],
+      "ci95": [
+        [
+          -7.64,
+          -3.51
+        ],
+        [
+          0.07,
+          3.37
+        ],
+        [
+          2.6,
+          6.11
+        ],
+        [
+          -0.49,
+          0.45
+        ]
+      ]
+    },
+    "BFCL all": {
+      "share": [
+        1.37,
+        1.09,
+        1.45,
+        -0.58
+      ],
+      "ci95": [
+        [
+          0.15,
+          2.64
+        ],
+        [
+          0.05,
+          2.11
+        ],
+        [
+          0.59,
+          2.31
+        ],
+        [
+          -1.1,
+          -0.06
+        ]
+      ]
+    },
+    "IFEval strict prompt": {
+      "share": [
+        -1.88,
+        -3.2,
+        -4.41,
+        -0.31
+      ],
+      "ci95": [
+        [
+          -3.4,
+          -0.35
+        ],
+        [
+          -4.84,
+          -1.6
+        ],
+        [
+          -6.08,
+          -2.77
+        ],
+        [
+          -1.59,
+          0.92
+        ]
+      ]
+    },
+    "ifeval_mean_tokens": {
+      "share": [
+        24.29,
+        88.0,
+        122.89,
+        -42.0
+      ],
+      "ci95": [
+        [
+          3.89,
+          44.92
+        ],
+        [
+          65.14,
+          111.82
+        ],
+        [
+          97.0,
+          149.5
+        ],
+        [
+          -62.48,
+          -22.45
+        ]
+      ]
+    }
+  },
+  "same_weights_run_twice": {
+    "d0000 against results/base": {
+      "BFCL simple": {
+        "n": 400,
+        "before": 83.0,
+        "after": 83.5,
+        "diff": 0.5,
+        "ci95": [
+          0.0,
+          1.2
+        ],
+        "gained": 2,
+        "lost": 0,
+        "p": 0.5
+      },
+      "BFCL multiple": {
+        "n": 200,
+        "before": 77.0,
+        "after": 76.0,
+        "diff": -1.0,
+        "ci95": [
+          -2.5,
+          0.0
+        ],
+        "gained": 0,
+        "lost": 2,
+        "p": 0.5
+      },
+      "BFCL irrelevance": {
+        "n": 240,
+        "before": 88.3,
+        "after": 88.8,
+        "diff": 0.4,
+        "ci95": [
+          0.0,
+          1.2
+        ],
+        "gained": 1,
+        "lost": 0,
+        "p": 1.0
+      },
+      "BFCL all": {
+        "n": 840,
+        "before": 83.1,
+        "after": 83.2,
+        "diff": 0.1,
+        "ci95": [
+          -0.4,
+          0.6
+        ],
+        "gained": 3,
+        "lost": 2,
+        "p": 1.0
+      },
+      "IFEval strict prompt": {
+        "n": 541,
+        "before": 58.4,
+        "after": 58.0,
+        "diff": -0.4,
+        "ci95": [
+          -2.6,
+          2.0
+        ],
+        "gained": 19,
+        "lost": 21,
+        "p": 0.8746
+      }
+    },
+    "d1111 against results/toolace_s0": {
+      "BFCL simple": {
+        "n": 400,
+        "before": 85.2,
+        "after": 84.8,
+        "diff": -0.5,
+        "ci95": [
+          -1.5,
+          0.5
+        ],
+        "gained": 1,
+        "lost": 3,
+        "p": 0.625
+      },
+      "BFCL multiple": {
+        "n": 200,
+        "before": 87.0,
+        "after": 87.0,
+        "diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "gained": 0,
+        "lost": 0,
+        "p": 1.0
+      },
+      "BFCL irrelevance": {
+        "n": 240,
+        "before": 88.8,
+        "after": 89.2,
+        "diff": 0.4,
+        "ci95": [
+          0.0,
+          1.2
+        ],
+        "gained": 1,
+        "lost": 0,
+        "p": 1.0
+      },
+      "BFCL all": {
+        "n": 840,
+        "before": 86.7,
+        "after": 86.5,
+        "diff": -0.1,
+        "ci95": [
+          -0.6,
+          0.4
+        ],
+        "gained": 2,
+        "lost": 3,
+        "p": 1.0
+      },
+      "IFEval strict prompt": {
+        "n": 541,
+        "before": 50.1,
+        "after": 48.2,
+        "diff": -1.8,
+        "ci95": [
+          -3.7,
+          -0.2
+        ],
+        "gained": 7,
+        "lost": 17,
+        "p": 0.0639
+      }
+    }
+  },
+  "dev_rank_agreement": {
+    "variants": 18,
+    "plain_kl with IFEval strict prompt": -0.76,
+    "val_loss with BFCL simple": -0.13,
+    "val_loss with BFCL multiple": -0.14,
+    "val_loss with BFCL irrelevance": -0.28,
+    "val_loss with BFCL all": -0.69
+  }
+}

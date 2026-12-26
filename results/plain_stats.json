@@ -1,0 +1,23 @@
+{
+  "source": "data/dolly/databricks-dolly-15k.jsonl",
+  "train": 1987,
+  "dev": 300,
+  "train_categories": {
+    "creative_writing": 245,
+    "general_qa": 253,
+    "open_qa": 248,
+    "brainstorming": 245,
+    "summarization": 254,
+    "classification": 244,
+    "closed_qa": 251,
+    "information_extraction": 247
+  },
+  "answer_tokens_mean": 195.1,
+  "answer_tokens_max": 1016,
+  "dropped": {
+    "dropped: too long": 613,
+    "dropped: duplicate": 184,
+    "dropped: answer cut off or empty": 13,
+    "dropped: overlaps IFEval": 1
+  }
+}
